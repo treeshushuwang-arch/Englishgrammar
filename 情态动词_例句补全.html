@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modal Verbs · 情态动词｜每个用法配例句（补全版）</title>
+<style>
+:root{
+  --paper:#FAF7EE; --page:#F2EDE1; --navy:#1E4A6E; --head:#2C5C85;
+  --orange:#C0501C; --usage:#3E6380; --en:#203B54; --cn:#6E8F7C;
+  --line:#E4DDCC; --zebra:#F7F3E9; --muted:#8A9AA5;
+}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 16px 60px;background:var(--page);
+  font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;color:var(--en)}
+.wrap{max-width:1080px;margin:0 auto}
+.page{background:var(--paper);padding:34px 38px 30px;margin-bottom:26px;
+  border:1px solid var(--line);border-radius:6px;box-shadow:0 4px 18px rgba(30,74,110,.07)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:34px;color:var(--navy);
+  margin:0 0 10px;letter-spacing:.5px}
+.rule{width:196px;height:6px;background:#D2691E;border-radius:2px;margin:0 0 8px}
+.sub{color:var(--usage);font-size:14px;margin:0 0 22px}
+h2{font-size:19px;color:var(--navy);margin:34px 0 12px;padding-left:11px;
+  border-left:5px solid #D2691E}
+table{width:100%;border-collapse:collapse;table-layout:fixed;background:#fff}
+th{background:var(--head);color:#fff;text-align:left;font-size:16px;font-weight:600;
+  padding:11px 14px;border:1px solid var(--head)}
+th:nth-child(1){width:16%} th:nth-child(2){width:24%} th:nth-child(3){width:60%}
+td{border:1px solid var(--line);padding:11px 14px;vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--zebra)}
+td.word{background:#fff !important;text-align:left}
+.w{display:block;font-family:Georgia,serif;font-size:23px;font-weight:700;
+  color:var(--orange);margin-bottom:7px}
+.uses{display:block;font-size:12.5px;line-height:1.6;color:#5B7A91}
+td.usage{font-size:14px;color:var(--usage);line-height:1.6}
+.badge{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:3px;
+  margin-bottom:7px;letter-spacing:.3px}
+.b-old{background:#E4EEF5;color:var(--head)}
+.b-new{background:#FBEBDD;color:#B45309}
+.en{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.55;color:var(--en)}
+.en b.m{color:var(--orange);font-weight:700}
+.cn{font-size:13.5px;line-height:1.65;color:var(--cn);margin-top:5px}
+.foot{font-size:12px;color:var(--muted);margin-top:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:5px;padding:18px 22px;margin-bottom:14px}
+.rhyme{font-size:16px;line-height:2;color:var(--navy)}
+.rhyme b{color:var(--orange)}
+.ladder{display:flex;gap:8px;align-items:stretch;margin:14px 0 6px}
+.step{flex:1;text-align:center;padding:11px 4px;border-radius:4px;color:#fff;font-weight:700;
+  font-family:Georgia,serif;font-size:17px}
+.step small{display:block;font-family:"Microsoft YaHei",sans-serif;font-size:11.5px;
+  font-weight:400;opacity:.92;margin-top:4px}
+.axis{display:flex;justify-content:space-between;font-size:12.5px;color:var(--usage)}
+.mini{width:100%;border-collapse:collapse;font-size:14px}
+.mini th{font-size:14px;padding:9px 12px}
+.mini td{padding:9px 12px;font-size:14px;line-height:1.6}
+.mini td:first-child{color:var(--orange);font-weight:700;width:32%}
+ol{padding-left:22px;margin:8px 0} li{line-height:2;font-size:15px}
+.ans{font-size:13.5px;color:var(--cn);margin-top:8px}
+pre{background:#F7F3E9;border:1px solid var(--line);border-radius:4px;padding:14px;
+  font-size:12.5px;line-height:1.7;overflow-x:auto;white-space:pre;color:#33475B}
+.note{font-size:13px;color:var(--usage);line-height:1.8}
+.q{background:#fff;border:1px solid var(--line);border-radius:5px;padding:16px 20px;margin-bottom:12px}
+.q .stem{font-family:Georgia,"Times New Roman",serif;font-size:15.5px;line-height:1.6;margin:0 0 4px;color:var(--en)}
+.q .opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.q .opts span{background:#F4F1E8;border:1px solid var(--line);border-radius:4px;
+  padding:6px 14px;font-size:14px;color:var(--usage)}
+.sol-btn{background:var(--head);color:#fff;border:none;border-radius:4px;cursor:pointer;
+  padding:8px 18px;font-size:13.5px;font-family:inherit;letter-spacing:.5px}
+.sol-btn:hover{background:var(--navy)}
+.sol{display:none;margin-top:12px;background:#EFF5F1;border-left:4px solid var(--cn);
+  border-radius:3px;padding:12px 16px;font-size:13.5px;line-height:1.9;color:#3C5A4C}
+.sol.show{display:block}
+.sol b{color:var(--navy)}
+.sol .gloss{display:block;font-size:13px;line-height:1.9;color:#5B7A91;
+  background:#F4F1E8;border-radius:3px;padding:8px 12px;margin:8px 0}
+.sol .trans{display:block;font-size:13.5px;color:var(--navy);margin-top:8px;
+  border-top:1px dashed #C9D6CF;padding-top:8px}
+a{color:var(--head)}
+@media print{body{background:#fff;padding:0}.page{box-shadow:none;border:none;
+  page-break-after:always;margin:0;padding:20px}}
+</style>
+</head>
+<body><div class="wrap">
+
+<div class="page">
+  <h1>Modal Verbs &middot; 情态动词</h1>
+  <div class="rule"></div>
+  <p class="sub">每个用法配一条例句 &nbsp;|&nbsp; <b>教材原句</b>保留，<b>补充例句</b>为新拟，均延续 Unit 5 中华文化 / 非遗 / 社区 / 国际交流主题</p>
+  <h2>Part 1 &nbsp; can / could / may / might / will</h2>
+  <table><thead><tr><th>情态动词</th><th>用法</th><th>例句</th></tr></thead><tbody><tr>
+<td class='word' rowspan='3'><span class='w'>can</span><span class='uses'>能力 · 许可 · 客观可能性</span></td>
+<td class='usage'>能力（客观条件具备）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>Local communities <b class='m'>can</b> organize foreign friends to visit local craft workshops.</div><div class='cn'>当地社区可以组织外国友人参观本地手工艺作坊。</div></td>
+</tr>
+<tr>
+<td class='usage'>许可（口语中“可以”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>You <b class='m'>can</b> use the school hall for the culture show if you book it first.</div><div class='cn'>提前预约的话，你们可以借用学校礼堂办文化展。</div></td>
+</tr>
+<tr>
+<td class='usage'>客观可能性（“有时会 / 可能会”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>Old paper books <b class='m'>can</b> get damaged easily in wet weather.</div><div class='cn'>古籍在潮湿天气里很容易受损。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>could</span><span class='uses'>can 的过去式；委婉请求 / 推测</span></td>
+<td class='usage'>can 的过去式（过去的能力）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>My grandma <b class='m'>could</b> cut paper flowers when she was only ten.</div><div class='cn'>我奶奶十岁时就会剪窗花了。</div></td>
+</tr>
+<tr>
+<td class='usage'>委婉请求</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'><b class='m'>Could</b> you help us introduce Chinese tea culture to the international students?</div><div class='cn'>你能帮我们向国际学生介绍一下中国茶文化吗？</div></td>
+</tr>
+<tr>
+<td class='usage'>推测（把握不大的“可能”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>The old teapot <b class='m'>could</b> be from the Ming Dynasty, but we are not sure.</div><div class='cn'>这把老茶壶可能是明代的，但我们还不能确定。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>may</span><span class='uses'>许可 · 温和建议 · 推测（正式）</span></td>
+<td class='usage'>许可（正式）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>Visitors <b class='m'>may</b> take photos of the murals, but they mustn't use flash.</div><div class='cn'>游客可以拍摄壁画，但禁止使用闪光灯。</div></td>
+</tr>
+<tr>
+<td class='usage'>温和建议（may want to，“不妨”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>You <b class='m'>may want to</b> arrive ten minutes early to get a good seat for the folk show.</div><div class='cn'>你不妨提前十分钟到，好占个看民俗表演的位子。</div></td>
+</tr>
+<tr>
+<td class='usage'>推测（正式，“可能”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>The temple <b class='m'>may</b> date back to the Tang Dynasty, according to local records.</div><div class='cn'>据地方志记载，这座寺庙可能始建于唐代。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='2'><span class='w'>might</span><span class='uses'>比 may 语气更弱的推测 / 建议</span></td>
+<td class='usage'>比 may 更弱的推测</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>The weather is so changeable here. It <b class='m'>might</b> turn windy and rainy.</div><div class='cn'>这里天气多变，说不定会刮风下雨。</div></td>
+</tr>
+<tr>
+<td class='usage'>委婉建议（“不妨试试”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>You <b class='m'>might</b> try adding a little honey if the tea tastes too strong.</div><div class='cn'>要是茶太浓，你不妨加点蜂蜜试试。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>will</span><span class='uses'>意愿 · 承诺 · 客观未来状态</span></td>
+<td class='usage'>意愿（当场决定 / 主动提出）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>Don't worry — I <b class='m'>will</b> help you carry the lanterns.</div><div class='cn'>别担心，我来帮你搬灯笼。</div></td>
+</tr>
+<tr>
+<td class='usage'>承诺</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>We <b class='m'>will</b> never give up our efforts to preserve traditional Chinese culture.</div><div class='cn'>我们永远不会放弃弘扬中国传统文化的努力。</div></td>
+</tr>
+<tr>
+<td class='usage'>客观未来状态（单纯将来事实）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>The culture festival <b class='m'>will</b> open on the first Saturday of next month.</div><div class='cn'>文化节将于下月第一个周六开幕。</div></td>
+</tr></tbody></table>
+  <p class="foot">新编实用英语综合教程 1（第六版）&middot; Unit 5 &middot; Trying Your Hand &nbsp;|&nbsp; 例句补全版（1/2）</p>
+</div>
+
+<div class="page">
+  <h1>Modal Verbs &middot; 情态动词</h1>
+  <div class="rule"></div>
+  <p class="sub">每个用法配一条例句 &nbsp;|&nbsp; need 与 have to 另补「肯定句 / 人称时态变化 / 否定」三个高频易错点</p>
+  <h2>Part 2 &nbsp; would / must / should / need / have to</h2>
+  <table><thead><tr><th>情态动词</th><th>用法</th><th>例句</th></tr></thead><tbody><tr>
+<td class='word' rowspan='3'><span class='w'>would</span><span class='uses'>委婉请求 · 意愿 · 过去习惯</span></td>
+<td class='usage'>委婉请求（最客气）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'><b class='m'>Would</b> you please take me to the local food potluck in your village?</div><div class='cn'>您能带我去参加村里的百家宴吗？</div></td>
+</tr>
+<tr>
+<td class='usage'>意愿（would like to，“想 / 愿意”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>I <b class='m'>would like to</b> learn how to make rice dumplings from your grandma.</div><div class='cn'>我想跟你奶奶学包粽子。</div></td>
+</tr>
+<tr>
+<td class='usage'>过去习惯（“过去常常”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>Every Spring Festival, the villagers <b class='m'>would</b> gather to watch the dragon dance.</div><div class='cn'>过去每年春节，村民们都会聚在一起看舞龙。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>must</span><span class='uses'>必须（主观）；禁止 mustn&#x27;t；肯定推测</span></td>
+<td class='usage'>必须（主观，说话人认为非做不可）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>We <b class='m'>must</b> finish this new project promotion by the end of the week.</div><div class='cn'>我们必须在本周结束前完成这项新项目的推广。</div></td>
+</tr>
+<tr>
+<td class='usage'>禁止（mustn&#x27;t）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>Visitors <b class='m'>mustn't</b> touch the murals with their hands.</div><div class='cn'>游客不得用手触摸壁画。</div></td>
+</tr>
+<tr>
+<td class='usage'>肯定推测（must be，“一定 / 准是”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>The light is still on in the workshop — the craftsmen <b class='m'>must</b> be working late again.</div><div class='cn'>作坊里灯还亮着，匠人们准是又在加班。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>should</span><span class='uses'>应该 · 建议 · 有依据的推测</span></td>
+<td class='usage'>应该（义务、规范）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>Students <b class='m'>shouldn't</b> smoke, whether on or off campus.</div><div class='cn'>学生在校内校外都不应该吸烟。</div></td>
+</tr>
+<tr>
+<td class='usage'>建议（“最好 / 不妨”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>You <b class='m'>should</b> try the hand-made rice cakes at the village fair.</div><div class='cn'>村集上的手工米糕，你不妨尝一尝。</div></td>
+</tr>
+<tr>
+<td class='usage'>有依据的推测（“按理应该”）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>The bus left an hour ago, so they <b class='m'>should</b> be at the heritage site by now.</div><div class='cn'>车一小时前就出发了，他们这会儿应该已经到遗址了。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>need</span><span class='uses'>需要（多用于否定句 / 疑问句）</span></td>
+<td class='usage'>疑问句（情态 need + 动词原形）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'><b class='m'>Need</b> we sign up in advance for the visit to the cultural heritage site?</div><div class='cn'>参观这处文化遗产遗址，我们需要提前报名吗？</div></td>
+</tr>
+<tr>
+<td class='usage'>否定句（needn&#x27;t = 不必）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>You <b class='m'>needn't</b> bring your own tools — the workshop provides everything.</div><div class='cn'>你不必自带工具，工作坊一应俱全。</div></td>
+</tr>
+<tr>
+<td class='usage'>辨析补充：肯定句改用实义动词 need to do</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>We <b class='m'>need to</b> book a guide two days in advance.</div><div class='cn'>我们需要提前两天预约一位讲解员。</div></td>
+</tr>
+<tr>
+<td class='word' rowspan='3'><span class='w'>have to</span><span class='uses'>客观必要的“不得不”（半情态）</span></td>
+<td class='usage'>客观必要（外部条件所迫）</td>
+<td class='example'><span class='badge b-old'>教材原句</span><div class='en'>The lyrics <b class='m'>have to</b> be recorded word by word to prevent the loss of this folk epic.</div><div class='cn'>必须逐字记录歌词，以防这部民间史诗失传。</div></td>
+</tr>
+<tr>
+<td class='usage'>半情态：有人称 / 时态变化（has to / had to）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>We <b class='m'>had to</b> move the folk show indoors because of the rain.</div><div class='cn'>因为下雨，我们不得不把民俗演出挪到室内。</div></td>
+</tr>
+<tr>
+<td class='usage'>否定 don&#x27;t have to（不必 ≠ 禁止）</td>
+<td class='example'><span class='badge b-new'>补充</span><div class='en'>You <b class='m'>don't have to</b> pay for the workshop; it is free for students.</div><div class='cn'>工作坊不用付费，学生免费参加。</div></td>
+</tr></tbody></table>
+  <p class="foot">新编实用英语综合教程 1（第六版）&middot; Unit 5 &middot; Trying Your Hand &nbsp;|&nbsp; 例句补全版（2/2）</p>
+</div>
+
+<div class="page">
+  <h1>课堂配套 &middot; 口诀 / 辨析 / 练习</h1>
+  <div class="rule"></div>
+  <p class="sub"> Memorization &middot; Contrast &middot; Practice &nbsp;|&nbsp; 可直接截图进课件或印成讲义</p>
+
+  <h2>一、记忆口诀</h2>
+  <div class="card rhyme">
+    <b>can</b> 表能力，<b>may</b> 给许可；<b>could / would</b> 开口最客气。<br>
+    <b>must</b> 是主观，<b>have to</b> 是客观；<b>mustn't</b> 是禁止，<b>needn't / don't have to</b> 是不必。<br>
+    推测排排队：<b>must</b> 最肯定，<b>might / could</b> 最没底。<br>
+    <b>need</b> 爱问又爱否，肯定句里换 <b>need to</b>。
+  </div>
+
+  <h2>二、推测语气强弱阶梯（图示）</h2>
+  <div class="card">
+    <div class="ladder">
+      <div class="step" style="background:#1E4A6E">must<small>一定 / 准是</small></div>
+      <div class="step" style="background:#2C5C85">should<small>按理应该</small></div>
+      <div class="step" style="background:#4E7DA0">may<small>可能</small></div>
+      <div class="step" style="background:#7FA2BC">might<small>也许</small></div>
+      <div class="step" style="background:#A9BFD0">could<small>说不定</small></div>
+    </div>
+    <div class="axis"><span>◀ 把握大（说话人有依据）</span><span>把握小（只是猜）▶</span></div>
+  </div>
+
+  <h2>三、三组高频易混辨析</h2>
+  <div class="card">
+    <table class="mini">
+      <thead><tr><th>易混点</th><th>区别</th><th>对比例句</th></tr></thead>
+      <tbody>
+        <tr><td>mustn't &ne; don't have to / needn't</td><td>前者＝<b>禁止</b>；后者＝<b>不必</b>（可以不做，做了也不违规）</td>
+            <td>Visitors <b>mustn't</b> touch the murals. / You <b>don't have to</b> pay; it is free.</td></tr>
+        <tr><td>must &ne; have to</td><td>must 是<b>说话人自己</b>认为必须；have to 是<b>规定 / 天气等外部条件</b>所迫</td>
+            <td>We <b>must</b> finish it this week. / We <b>had to</b> move the show indoors because of the rain.</td></tr>
+        <tr><td>情态 need &ne; 实义 need to</td><td>情态 need 只用于<b>疑问句 / 否定句</b>；肯定句要用 <b>need to do</b></td>
+            <td><b>Need</b> we sign up? / You <b>needn't</b> bring tools. / We <b>need to</b> book a guide.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>四、随堂选择（选出最合适的情态动词，点击查看答案与详解）</h2>
+  <div class="q">
+    <p class="stem">1. Visitors ___ touch the murals with their hands. It is not allowed.</p>
+    <div class="opts"><span>A. needn't</span><span>B. don't have to</span><span>C. mustn't</span><span>D. shouldn't</span></div>
+    <button class="sol-btn" type="button">点击显示答案与详解</button>
+    <div class="sol"><b>答案：C. mustn't</b>（禁止；不得＝一定不要做）<br>
+    题干说 It is not allowed（不允许），是<b>禁止</b>，用 mustn't。<br>
+    <span class="gloss">选项释义：A. needn't 不必（没必要做）｜B. don't have to 不必（不用做，做了也没事）｜C. mustn't 禁止（绝对不许）｜D. shouldn't 不应该（只是建议，语气弱）</span><br>
+    辨析：needn't / don't have to＝<b>不必</b>（可以不做）；shouldn't 只是<b>建议</b>"不应该"，语气达不到"禁止"。<span class="trans">全句翻译：游客不得用手触摸壁画，这是不允许的。</span></div>
+  </div>
+  <div class="q">
+    <p class="stem">2. You ___ bring your own tools; the workshop provides everything.</p>
+    <div class="opts"><span>A. mustn't</span><span>B. needn't</span><span>C. can't</span><span>D. shouldn't</span></div>
+    <button class="sol-btn" type="button">点击显示答案与详解</button>
+    <div class="sol"><b>答案：B. needn't</b>（不必；不需要）<br>
+    后半句 the workshop provides everything（工作坊全都有），说明<b>没有必要</b>自带工具，用 needn't（不必）。<br>
+    <span class="gloss">选项释义：A. mustn't 禁止（不许带）｜B. needn't 不必（不需要）｜C. can't 不能（没能力 / 不许可）｜D. shouldn't 不应该（建议语气）</span><br>
+    辨析：mustn't 是禁止"不许带"，与句意相反；情态 need 常用于否定句、疑问句。<span class="trans">全句翻译：你不必自带工具，工作坊一应俱全。</span></div>
+  </div>
+  <div class="q">
+    <p class="stem">3. The light is still on in the workshop — the craftsmen ___ be working late again.</p>
+    <div class="opts"><span>A. must</span><span>B. can</span><span>C. might not</span><span>D. need</span></div>
+    <button class="sol-btn" type="button">点击显示答案与详解</button>
+    <div class="sol"><b>答案：A. must</b>（准是；一定是——语气最肯定的推测）<br>
+    前句是明确依据（灯还亮着），据此做出<b>肯定推测</b>"准是在加班"，用 must be doing。<br>
+    <span class="gloss">选项释义：A. must 准是 / 一定是（有依据的肯定推测）｜B. can 会（表推测一般不用于肯定句）｜C. might not 可能不会（与句意相反）｜D. need 需要（不是推测用法）</span><br>
+    辨析：can 表推测一般不用于肯定句；must 推测语气最肯定。<span class="trans">全句翻译：作坊里的灯还亮着——匠人们准是又在加班了。</span></div>
+  </div>
+  <div class="q">
+    <p class="stem">4. ___ you please take me to the local food potluck in your village?</p>
+    <div class="opts"><span>A. Must</span><span>B. Need</span><span>C. Would</span><span>D. Will</span></div>
+    <button class="sol-btn" type="button">点击显示答案与详解</button>
+    <div class="sol"><b>答案：C. Would</b>（愿意吗？——最客气的请求，相当于"能否请您"）<br>
+    Would you please...? 是<b>最客气</b>的委婉请求句型。<br>
+    <span class="gloss">选项释义：A. Must 必须（语气生硬，不用于请求）｜B. Need 需要（用于疑问句但不是请求句型）｜C. Would 愿意（委婉请求，最礼貌）｜D. Will 愿意吗（直接，礼貌程度不如 would）</span><br>
+    辨析：Could you...? 也客气，但四个选项中只有 Would 能与 please 搭配出这一经典句型；Must / Need 语气生硬，Will 偏直接。<span class="trans">全句翻译：您能带我去参加你们村里的百家宴吗？</span></div>
+  </div>
+  <div class="q">
+    <p class="stem">5. The old teapot ___ be from the Ming Dynasty, but we are not sure.</p>
+    <div class="opts"><span>A. must</span><span>B. can't</span><span>C. could</span><span>D. should</span></div>
+    <button class="sol-btn" type="button">点击显示答案与详解</button>
+    <div class="sol"><b>答案：C. could</b>（可能是——把握不大的猜测）<br>
+    后半句 but we are not sure（不确定），说明只是<b>把握不大的猜测</b>，用 could / might。<br>
+    <span class="gloss">选项释义：A. must 一定是（太肯定，与 not sure 矛盾）｜B. can't 不可能是（否定推测，与句意相反）｜C. could 可能是（弱推测，留有余地）｜D. should 按理应该（有依据的推测，此处依据不足）</span><br>
+    辨析：must 表示"一定是"，与 not sure 矛盾；should 是"按理应该"，依据不足。<span class="trans">全句翻译：这把老茶壶可能是明代的，但我们还不确定。</span></div>
+  </div>
+  <div class="q">
+    <p class="stem">6. Every Spring Festival, the villagers ___ gather to watch the dragon dance.</p>
+    <div class="opts"><span>A. will</span><span>B. would</span><span>C. must</span><span>D. need</span></div>
+    <button class="sol-btn" type="button">点击显示答案与详解</button>
+    <div class="sol"><b>答案：B. would</b>（过去常常会——表示过去的习惯）<br>
+    Every Spring Festival + 过去语境，表示<b>过去的习惯</b>"过去常常"，用 would + 动词原形。<br>
+    <span class="gloss">选项释义：A. will 会（将来 / 现在的意愿，不是过去）｜B. would 过去常常（过去习惯性动作）｜C. must 必须（主观要求，不合句意）｜D. need 需要（不合句意）</span><br>
+    辨析：will 表将来的意愿 / 客观将来，不合"过去每年"的语境。<span class="trans">全句翻译：过去每年春节，村民们都会聚在一起看舞龙。</span></div>
+  </div>
+  <p class="note">全部做完后可逐题点开核对；课堂上建议先集体作答，再点开答案讲辨析。</p>
+
+  <p class="foot">新编实用英语综合教程 1（第六版）&middot; Unit 5 &middot; Trying Your Hand &nbsp;|&nbsp; 配套练习页</p>
+</div>
+
+<script>
+document.querySelectorAll('.sol-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var sol = btn.nextElementSibling;
+    var open = sol.classList.toggle('show');
+    btn.textContent = open ? '收起答案与详解' : '点击显示答案与详解';
+  });
+});
+</script>
+</body></html>
